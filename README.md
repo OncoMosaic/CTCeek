@@ -114,3 +114,7 @@ Terrazzan et al., manuscript in revision; this line will be updated on publicati
 
 This project is licensed under the GNU GENERAL PUBLIC LICENSE v3 - see the `LICENSE` file for details.
 CTCeek v1.1 and v1.2 are modified versions of CTCeek v1 (https://github.com/PietroAnc/CTCeek), changed in December 2026.
+
+## Authors
+
+CTCeek was developed by Pachara Trevisan, Stefano Volinia and Pietro Ancona.
