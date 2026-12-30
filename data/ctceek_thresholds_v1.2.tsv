@@ -1,0 +1,3 @@
+score	threshold	rule	n_PBMC	n_platelet	source
+CTC_score	0.051	quantile 0.99 (type 7) among reference PBMCs and platelets, pooled	10431	57	CTCeek_singler_reference_v1.2_counts.rds
+epithelial_score	0.0791	quantile 0.99 (type 7) among reference PBMCs and platelets, pooled	10431	57	CTCeek_singler_reference_v1.2_counts.rds

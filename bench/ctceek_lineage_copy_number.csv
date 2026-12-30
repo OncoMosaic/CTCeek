@@ -1,0 +1,3 @@
+"Comparison","N","Agreement","CTCeek_CTCs","Reference_CTCs","Shared_CTCs","Jaccard","Sensitivity"
+"CTCeek vs CopyKAT",90,"82 (91.1%)",84,88,82,"0.911","93.2% (82/88)"
+"CTCeek vs SCEVAN",90,"83 (92.2%)",84,77,77,"0.917","100.0% (77/77)"

@@ -1,0 +1,37 @@
+list	gene	source
+CTC	TM4SF1	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	KRT19	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	CLDN4	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	KRT8	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	AGR2	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	EPCAM	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	KRT18	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	ELF3	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	SLC39A6	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	TSPAN1	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	EFNA1	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	TACSTD2	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	CLDN7	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	UGDH	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	TNFRSF12A	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+CTC	CLDN3	replicated markers, AUC_plot_genes_validation.csv md5 f9fd326f73a55cd2277b5e814a275bba
+PAN_STATE	TM4SF1	v1.1
+PAN_STATE	TNFRSF12A	v1.1
+EPI	EPCAM	v1.1
+EPI	CLDN4	v1.1
+EPI	AGR2	v1.1
+EPI	KRT8	v1.1
+EPI	CLDN3	v1.1
+EPI	EFNA1	v1.1
+EPI	TSPAN1	v1.1
+FLAG_ENDO	CDH5	v1.1
+FLAG_ENDO	TIE1	v1.1
+FLAG_ENDO	TEK	v1.1
+FLAG_ENDO	KDR	v1.1
+FLAG_ENDO	CLEC14A	v1.1
+FLAG_ENDO	ROBO4	v1.1
+FLAG_STROMAL	FAP	v1.1
+FLAG_STROMAL	COL3A1	v1.1
+FLAG_STROMAL	PLN	v1.1
+FLAG_STROMAL	LMOD1	v1.1
+FLAG_STROMAL	CNN1	v1.1

@@ -1,0 +1,10 @@
+config.R
+*.rds
+*.log
+singler_parts*/
+*_predictions.csv
+app/www/*
+!app/www/.gitkeep
+.Rhistory
+.RData
+.Rproj.user/
